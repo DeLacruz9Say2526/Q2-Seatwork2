@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../2nd quarter"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "3rd Quarter"
+	}
+}

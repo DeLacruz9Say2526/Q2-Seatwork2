@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Drill 2"
+		},
+		{
+			"path": "../practice FOUR"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Seatwork2"
+	}
+}
